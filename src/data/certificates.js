@@ -1,0 +1,58 @@
+export const certificates = [
+  {
+    id: 1,
+    title: 'React - The Complete Guide',
+    issuer: 'Udemy',
+    date: '2025',
+    category: 'Web Development',
+    image: 'https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=800&auto=format&fit=crop',
+    link: '#',
+  },
+  {
+    id: 2,
+    title: 'Java Programming Fundamentals',
+    issuer: 'Oracle Academy',
+    date: '2024',
+    category: 'Programming',
+    image: 'https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=800&auto=format&fit=crop',
+    link: '#',
+  },
+  {
+    id: 3,
+    title: 'Introduction to Cybersecurity',
+    issuer: 'Cisco Networking Academy',
+    date: '2024',
+    category: 'Cybersecurity',
+    image: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=800&auto=format&fit=crop',
+    link: '#',
+  },
+  {
+    id: 4,
+    title: 'Responsive Web Design',
+    issuer: 'freeCodeCamp',
+    date: '2023',
+    category: 'Web Development',
+    image: 'https://images.unsplash.com/photo-1547658719-da2b51169166?q=80&w=800&auto=format&fit=crop',
+    link: '#',
+  },
+  {
+    id: 5,
+    title: 'Modern Web Dev Seminar',
+    issuer: 'University Tech Fair',
+    date: '2023',
+    category: 'Seminars',
+    image: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?q=80&w=800&auto=format&fit=crop',
+    link: '#',
+  },
+  {
+    id: 6,
+    title: 'Ethical Hacking Basics',
+    issuer: 'TryHackMe',
+    date: '2023',
+    category: 'Cybersecurity',
+    image: 'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=800&auto=format&fit=crop',
+    link: '#',
+  },
+]
+
+export const certificateCategories = ['All', 'Programming', 'Cybersecurity', 'Web Development', 'Seminars']

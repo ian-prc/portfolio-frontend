@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root,
+html.dark {
+  --color-bg: 15 23 42;
+  --color-surface: 30 41 59;
+  --color-surface-2: 36 49 70;
+  --color-text: 248 250 252;
+  --color-muted: 148 163 184;
+}
+
+html.light {
+  --color-bg: 248 250 252;
+  --color-surface: 255 255 255;
+  --color-surface-2: 238 242 247;
+  --color-text: 15 23 42;
+  --color-muted: 71 85 105;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+  background-color: rgb(var(--color-bg));
+  color: rgb(var(--color-text));
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+::selection {
+  background: #2563EB;
+  color: white;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #0F172A;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #2563EB, #06B6D4);
+  border-radius: 999px;
+}
+
+@layer components {
+  .glass {
+    @apply bg-base-surface/60 backdrop-blur-xl border border-white/10;
+  }
+
+  .section-container {
+    @apply max-w-6xl mx-auto px-6 md:px-10;
+  }
+
+  .section-eyebrow {
+    @apply text-xs uppercase tracking-[0.25em] text-secondary font-semibold mb-3;
+  }
+
+  .section-title {
+    @apply font-display text-3xl md:text-4xl font-bold text-base-text mb-4;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-primary bg-clip-text text-transparent;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-primary text-white font-semibold
+      shadow-glow transition-transform duration-300 hover:scale-105 active:scale-95;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center gap-2 px-6 py-3 rounded-xl border border-white/20 text-white font-semibold
+      transition-all duration-300 hover:border-secondary hover:text-secondary hover:scale-105 active:scale-95;
+  }
+
+  .card {
+    @apply glass rounded-2xl shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-primary/40;
+  }
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
